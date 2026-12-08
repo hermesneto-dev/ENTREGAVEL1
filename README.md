@@ -28,6 +28,4 @@ O Virtual DOM otimiza a performance porque mantem uma representacao virtual da e
 - Vite
 - JSX
 
-## Autor
 
-Projeto desenvolvido para atividade academica.
